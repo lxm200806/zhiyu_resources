@@ -1,0 +1,9 @@
+{
+  "_comment": "Krea2 Turbo 直给提示词（精简版，无 TextGenerateV2）。negative 在 CFG1 下无效，负向约束写进正向提示词。",
+  "prompt": {"node": "4", "field": "text"},
+  "negative": null,
+  "seed": {"node": "7", "field": "seed"},
+  "filename_prefix": {"node": "9", "field": "filename_prefix"},
+  "width": {"node": "6", "field": "width"},
+  "height": {"node": "6", "field": "height"}
+}

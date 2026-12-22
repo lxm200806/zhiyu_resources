@@ -1,0 +1,9233 @@
+{
+  "code": "zhiyu-c1",
+  "name": "知语主题词汇 C1",
+  "description": "知语自研主题词书 · 高级（CEFR C1） · 20 个主题 · 60 个单元 · 1158 词",
+  "level": "C1",
+  "targetWordCount": 1158,
+  "wordCount": 1158,
+  "source": "global-senses",
+  "words": [
+    {
+      "word": "vice",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "confine",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conform",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "esteem",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "radical",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "stereotype",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "handicap",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "outrage",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "plea",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prestige",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "simultaneous",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "unprecedented",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "vulnerable",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "aboriginal",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conspiracy",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "arbitrary",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "consensus",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conspicuous",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cordial",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "disclose",
+      "tags": [
+        "kew-unit:u1",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "gracious",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "integrity",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "liberate",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "realm",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "undermine",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "autonomy",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "bourgeois",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "brink",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "corps",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "culminate",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deceit",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "degenerate",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deposition",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "discourse",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "discrepancy",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "displace",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "empower",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "endow",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ensue",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "forthcoming",
+      "tags": [
+        "kew-unit:u2",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "henceforth",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hijack",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "humanitarian",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ideological",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "integral",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "intercourse",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mediate",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mingle",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "multitude",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "notorious",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "orthodox",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "persecute",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "precipitate",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "preclude",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "reconcile",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ridicule",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ruthless",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "scrutiny",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "segregate",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "solidarity",
+      "tags": [
+        "kew-unit:u3",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "summon",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "transcend",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "unanimous",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "vicious",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "vulgar",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "whitewash",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "acquiesce",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "affidavit",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "amiable",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "atrocity",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "candid",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "censure",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "circumscribe",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "clamor",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "coerce",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "compliance",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conciliate",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cosmopolitan",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "craze",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "debacle",
+      "tags": [
+        "kew-unit:u4",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deceased",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "demise",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "denunciation",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deplore",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "destitute",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "detriment",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "discord",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dissident",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "domicile",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ecclesiastical",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "egalitarian",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "emigrant",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "entrench",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "equitable",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "espionage",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "espouse",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "evict",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "exacerbate",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fanatic",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "feud",
+      "tags": [
+        "kew-unit:u5",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "flaunt",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "footing",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "forfeit",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fraudulent",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "genteel",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hegemony",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "impinge",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inconsistency",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "incriminate",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "indict",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "indigenous",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "injunction",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inmate",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "lapse",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "laud",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "lavish",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "litigate",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "malign",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "manslaughter",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "molest",
+      "tags": [
+        "kew-unit:u6",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "muster",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "null",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "obnoxious",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "onslaught",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "outright",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "paramount",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "parish",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "partisan",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "perjury",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "perpetuate",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pertain",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pervasive",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "phony",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "posthumous",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "precarious",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prerogative",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pretentious",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "privy",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "proffer",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prominence",
+      "tags": [
+        "kew-unit:u7",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "promiscuous",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "propriety",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "proxy",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "punitive",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "quell",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ramification",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "rampant",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "redress",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "repute",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "restitution",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "rhetoric",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "righteous",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sarcastic",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "shun",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sophistication",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "subvert",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "supplant",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "taboo",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tacit",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "trespass",
+      "tags": [
+        "kew-unit:u8",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "viable",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "advocate",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "condemn",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "worthy",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "starvation",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "adversity",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "affirm",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "intervene",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "liability",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "liberal",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "materialism",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mistress",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "oblige",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prevail",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "provision",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "accessary",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "advocator",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "civilize",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "commencement",
+      "tags": [
+        "kew-unit:u9",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deception",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dishonour",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "downfall",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "establishment",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "marxism",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "marxist",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "provocation",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "remonstrate",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "alienate",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "assault",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conformity",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deferential",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "destine",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "diminish",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "discreet",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "displacement",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "disproportionately",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "formulation",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "harmonious",
+      "tags": [
+        "kew-unit:u10",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "idealism",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ideology",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "impartial",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "implicit",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "indicative",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "irrespective",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "justification",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "miser",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "morality",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "normalization",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "notwithstanding",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "patriotic",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prevailing",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "probe",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "representation",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "royalty",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "snobbish",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "unify",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "utopian",
+      "tags": [
+        "kew-unit:u11",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "variance",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "vocal",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "whereby",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "alienation",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "amends",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "antiquated",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "apprise",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "arrogantly",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "burdensome",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ceremonial",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cohesion",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cohesive",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "condemnation",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "condolence",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "custodian",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deadlock",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "defiant",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "defraud",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "delinquency",
+      "tags": [
+        "kew-unit:u12",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "disadvantageous",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "discretion",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dishonorable",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "disloyalty",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "disreputable",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "encroach",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "exploitation",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "formality",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hallmark",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "heiress",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "infringement",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "intangible",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "intimation",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "invalidate",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "manipulation",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mediator",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "meteoric",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "microcosm",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mishandle",
+      "tags": [
+        "kew-unit:u13",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "notoriety",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "nullify",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "oppression",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "outcast",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "patriotism",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "placard",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ploy",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pompous",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "predominance",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prosecution",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "protracted",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "reliant",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "renowned",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "resilient",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "restrictive",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "seclude",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ultimatum",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "uncalled-for",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "unwarranted",
+      "tags": [
+        "kew-unit:u14",
+        "theme:society",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "indifferent",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dissatisfy",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "longing",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "august",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "arouse",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "brood",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "contempt",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "grieve",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "indignant",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dismay",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "entreat",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "evoke",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "heighten",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "implore",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "malice",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "reluctance",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "reproach",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "temperament",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "torment",
+      "tags": [
+        "kew-unit:u15",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "yearn",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "abhor",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ambivalent",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "atone",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "beguile",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "belligerent",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "blithe",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "caustic",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "chastise",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "complacent",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "countenance",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "crave",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "detest",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "diffident",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "disparage",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "euphoria",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "exasperate",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "exhilarate",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "exuberant",
+      "tags": [
+        "kew-unit:u16",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ferocious",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fervent",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fidelity",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "gratify",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "grudge",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "humiliate",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "lament",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "malevolent",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "nonchalant",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "nostalgia",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ordeal",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "perverse",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "relentless",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sanguine",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sardonic",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "touchy",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "vindictive",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "zeal",
+      "tags": [
+        "kew-unit:u17",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "persistence",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "bosom",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hateful",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "agitation",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "agonize",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "bitterness",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "haunt",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "rejoice",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "turbulent",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "apprehension",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "betrayal",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "consolation",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "contemptuous",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cutting",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "displeasure",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "elated",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "exasperation",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fastidious",
+      "tags": [
+        "kew-unit:u18",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fulfillment",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "indebted",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "indifference",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mania",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mourning",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "obliging",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "obsessive",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "offhand",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "regretful",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "regretfully",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "resentful",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "resonance",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "reticent",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "scornful",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "serenity",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sheepish",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tactful",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tenacious",
+      "tags": [
+        "kew-unit:u19",
+        "theme:emotion",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pacific",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "exceedingly",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "infer",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conceive",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conception",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "contemplate",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "intent",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "intrigue",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "irony",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ponder",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "concede",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "erroneous",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "paradox",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "profound",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tentative",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "analogy",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ascribe",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "baffle",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cardinal",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conclusive",
+      "tags": [
+        "kew-unit:u20",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conversely",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cunning",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cynical",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deem",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "differentiate",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "discern",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dubious",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "envisage",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "exemplify",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ingenuity",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "intellect",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pragmatic",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "premise",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prophecy",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "retrospect",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "allude",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "astute",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "categorical",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cognizant",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "concerted",
+      "tags": [
+        "kew-unit:u21",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "construe",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "corroborate",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "daze",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "delude",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dichotomy",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "disparate",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "envision",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "equivocal",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "eschew",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "existential",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fallacy",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fallible",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fortitude",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "grandiose",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "judicious",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ludicrous",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "metaphysics",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "negate",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "nuance",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "oblivious",
+      "tags": [
+        "kew-unit:u22",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "optimal",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "parochial",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "permanence",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "preoccupy",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "preposterous",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "propensity",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "purport",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "putative",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "rationale",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "recollect",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "relativism",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "salient",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "scant",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "temporal",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sceptical",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "contradiction",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "doubtless",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "generalization",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inference",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "standpoint",
+      "tags": [
+        "kew-unit:u23",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "impermanency",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "strategic",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "aspiration",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "assert",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cognitive",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deduction",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deviation",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "distortion",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inasmuch",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "indiscriminately",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "instrumental",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "intricacy",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "layman",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "manipulate",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "perplex",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "plausible",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "predestine",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "premature",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prescient",
+      "tags": [
+        "kew-unit:u24",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pretext",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "refute",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "revelation",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "absurdity",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "analytic",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "assertion",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "attributable",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "attribution",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "bona fide",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "coinage",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conceivable",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "contemplation",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deliberation",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "disprove",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "divergence",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dogged",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "enumerate",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "err",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "foretell",
+      "tags": [
+        "kew-unit:u25",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "gullible",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inattention",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "insofar",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ironical",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "meticulously",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "obsess",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "outlandish",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "philosophical",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pinnacle",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pioneering",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "precedence",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "reappraisal",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "reminiscent",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "resilience",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "resolutely",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "situational",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "subliminal",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "supposition",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "unthinkable",
+      "tags": [
+        "kew-unit:u26",
+        "theme:thinking",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "supreme",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "enforce",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "amendment",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sanction",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "bureau",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "decree",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "judicial",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "petition",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "uphold",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "veto",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "allegiance",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "asylum",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "authoritarian",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "caucus",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "civic",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "depose",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "devolve",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "diplomacy",
+      "tags": [
+        "kew-unit:u27",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "enact",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "extradite",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "incumbent",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "lenient",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "manifesto",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "militia",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "quash",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "treason",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "writ",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "statesman",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "republican",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "senate",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "bureaucracy",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "commonwealth",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "constituent",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "denationalize",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "execution",
+      "tags": [
+        "kew-unit:u28",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "legitimate",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "overthrow",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "regime",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tyranny",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "canvass",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "commissioner",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "democrat",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hereby",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inauguration",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "notary",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prosecutor",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "provincial",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "secretariat",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "smuggling",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sovereignty",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "suppression",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "taxation",
+      "tags": [
+        "kew-unit:u29",
+        "theme:government",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "savage",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "desolate",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dissipate",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "herald",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "perish",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ripple",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tranquil",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "calamity",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cavern",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deluge",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dormant",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "flora",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fungus",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tinge",
+      "tags": [
+        "kew-unit:u30",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hawk",
+      "tags": [
+        "kew-unit:u31",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hur",
+      "tags": [
+        "kew-unit:u31",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inlet",
+      "tags": [
+        "kew-unit:u31",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "alpine",
+      "tags": [
+        "kew-unit:u31",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "arable",
+      "tags": [
+        "kew-unit:u31",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "estuary",
+      "tags": [
+        "kew-unit:u31",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "granular",
+      "tags": [
+        "kew-unit:u31",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "herbivorous",
+      "tags": [
+        "kew-unit:u31",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "migratory",
+      "tags": [
+        "kew-unit:u31",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mirage",
+      "tags": [
+        "kew-unit:u31",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "secluded",
+      "tags": [
+        "kew-unit:u31",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "terrestrial",
+      "tags": [
+        "kew-unit:u31",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tranquility",
+      "tags": [
+        "kew-unit:u31",
+        "theme:nature",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "attain",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "compile",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "criterion",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "utilize",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "recipient",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "thesis",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "anthropology",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "authoritative",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "facilitate",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "surpass",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tedious",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "affiliate",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "array",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "articulate",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "assimilate",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "breadth",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "consolidate",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "discrete",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "elicit",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "embed",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "enlighten",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "impart",
+      "tags": [
+        "kew-unit:u32",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "intrinsic",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "latent",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "obscure",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pertinent",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "rectify",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "retention",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "appraise",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "aptitude",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "augment",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "coherence",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dissertation",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "eminent",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "extol",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "locus",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mandatory",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pedagogy",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "plagiarize",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prolific",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tertiary",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "acquisition",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "suspension",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "acquaint",
+      "tags": [
+        "kew-unit:u33",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "rigorous",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "equivalence",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "popularize",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "alignment",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "analogous",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "certification",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "clarity",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "confer",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "derivation",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fellowship",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "humanistic",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "illiterate",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inhibit",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "invaluable",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "postdoctoral",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "proficiency",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "quantitative",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "symposium",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "adept",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "adverbial",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "coeducation",
+      "tags": [
+        "kew-unit:u34",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "elaboration",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "explanatory",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "expulsion",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "humanities",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "idiomatic",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "illegible",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "illiteracy",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "instructive",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "invigilate",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "malleable",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "negation",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "numerate",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "permissive",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "phonetics",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prospectus",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "recitation",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "registrar",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "self-access",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "synopsis",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "textual",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "transferable",
+      "tags": [
+        "kew-unit:u35",
+        "theme:education",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "characterize",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "comprise",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ambiguous",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "feasible",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "indispensable",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "outset",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "utmost",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "contrive",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "diffuse",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inherent",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "innumerable",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "negligible",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "permeate",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "perpetual",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "proximity",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "thereafter",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "arduous",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "consummate",
+      "tags": [
+        "kew-unit:u36",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "continuum",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "delineate",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "detract",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "extricate",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "haphazard",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "impede",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inadvertent",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "incarnate",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "incongruous",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pervade",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ponderous",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "providence",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "recourse",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sundry",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "superfluous",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "underpin",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "wanton",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "everlasting",
+      "tags": [
+        "kew-unit:u37",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "liable",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "midst",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "render",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "thereby",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "transformation",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "advantageous",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "constraint",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deterioration",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "domain",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "facet",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fluctuation",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "imperative",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "incompatible",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "marginal",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "peripheral",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "recurrence",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "underlying",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "above-mentioned",
+      "tags": [
+        "kew-unit:u38",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "asymmetric",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "climactic",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "decided",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "disarray",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "endeavour",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "entirety",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "expressly",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "manifold",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mantle",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "monumental",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "needful",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "obtainable",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "overrun",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "par",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "refinement",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "utterance",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "variant",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "verification",
+      "tags": [
+        "kew-unit:u39",
+        "theme:uncategorized",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "venture",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "proposition",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "vocation",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conscientious",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "entail",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hoist",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "industrious",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "laborious",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "memorandum",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "practicable",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "predecessor",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "proficient",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "redundant",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "requisite",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "subordinate",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "terminate",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "concurrent",
+      "tags": [
+        "kew-unit:u40",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "meticulous",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "monotony",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "morale",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "practitioner",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "proprietor",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "reiterate",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "relinquish",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "stipulate",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "appraisal",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "endeavor",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hierarchy",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "induction",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "reimbursement",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "resignation",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "successor",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "undertaking",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "versatile",
+      "tags": [
+        "kew-unit:u41",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "bread-earner",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conscientiously",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "contractual",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conversant",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "craftsmanship",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "designation",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "drudgery",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inefficiency",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "jeopardise",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "know-how",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "negligence",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "painstaking",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "redundancy",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "remuneration",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "seniority",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "utilise",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "workmanship",
+      "tags": [
+        "kew-unit:u42",
+        "theme:work",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "chronic",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "syndrome",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "adverse",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "afflict",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "alleviate",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deficiency",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "eradicate",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "paralysis",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "susceptible",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "convulse",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "efficacy",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hereditary",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "insidious",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "lethal",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mutilate",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "narcotic",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "onset",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "pharmaceutical",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "plasma",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "psychotic",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "schizophrenic",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "seizure",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fatigue",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "transmission",
+      "tags": [
+        "kew-unit:u43",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "generic",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cocaine",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deficient",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "exertion",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "expectancy",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "visceral",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "airway",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "amputate",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cartilage",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "diaphragm",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "eradication",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hepatitis",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "insomnia",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "malnutrition",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "malpractice",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "paranoia",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "physique",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "postmortem",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "predisposition",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "preoperative",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "psychiatry",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "scalpel",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tranquilizer",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tumour",
+      "tags": [
+        "kew-unit:u44",
+        "theme:health",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "metropolitan",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "narrate",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "obscene",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "vicinity",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "gratuitous",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "innuendo",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "scathing",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sprawl",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dwelling",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "distort",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "periodical",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "propagate",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "radial",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "embankment",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "misrepresent",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "precinct",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "regeneration",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "standstill",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "waterfront",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "wordy",
+      "tags": [
+        "kew-unit:u45",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "vegetation",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deplete",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "catastrophe",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "barren",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "imminent",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inflict",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "offset",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "peril",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "reclaim",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "withstand",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dwindle",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "engulf",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "infest",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mitigate",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ominous",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "salvage",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "irrigate",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hasten",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "submerge",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "turbine",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "degradation",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "extraction",
+      "tags": [
+        "kew-unit:u46",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "incalculable",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "insulation",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "intensify",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "jeopardize",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "residual",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "accumulation",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "alluvial",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "amidst",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "arboreal",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "depletion",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "desertification",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "devastate",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "devastating",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hydroelectric",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "incineration",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "incinerator",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "innocuous",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mangrove",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "vulnerability",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "whaling",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "wreathe",
+      "tags": [
+        "kew-unit:u47",
+        "theme:environment",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "nucleus",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hypothesis",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "solidify",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "anthropologist",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cellular",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "homogeneous",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "specimen",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "velocity",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "astronomical",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "catalyst",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "composite",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "equilibrium",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fabricate",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inertia",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "lunar",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "magnitude",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "parameter",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "postulate",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "synthesis",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "anatomy",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "forensic",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "residue",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "substantiate",
+      "tags": [
+        "kew-unit:u48",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "zoology",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ampere",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "atmospheric",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "heterogeneity",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "barometer",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "capacitance",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "coefficient",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "combustion",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cosmos",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deflection",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deformation",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "empirical",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "filament",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fission",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fusion",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "infinity",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inorganic",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "instantaneous",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "metallurgy",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "oxide",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "oxidize",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "polymer",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "propagation",
+      "tags": [
+        "kew-unit:u49",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "spectrum",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "spherical",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "superiority",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ultraviolet",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "aerodynamics",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "aggregation",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "amplification",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "approximation",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "capillary",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "distil",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "embryo",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "meteorologist",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "meteorology",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "methodology",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "mutation",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "oceanography",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "optics",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "oscillate",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "perceptible",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "peroxide",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "propellent",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "translucent",
+      "tags": [
+        "kew-unit:u50",
+        "theme:science",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "correspondence",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "coincide",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "patron",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "habitual",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tiresome",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "commence",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "extravagant",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "groove",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hustle",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "intermittent",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "optimum",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "verge",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "alight",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deft",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ragged",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "redeem",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "semblance",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "troublesome",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "accustom",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "invariably",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "accordingly",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "needless",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "elapse",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fluorescent",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "idleness",
+      "tags": [
+        "kew-unit:u51",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prospective",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "regularity",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "reliance",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "resultant",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "subtle",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "appreciably",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "colloquial",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "disentangle",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "disuse",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "entrust",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "eventful",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "extravagance",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "finicky",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fodder",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "frugal",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "gratis",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "laden",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "living quarters",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "modish",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "observance",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "palatable",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prostrate",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "salutation",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "vainly",
+      "tags": [
+        "kew-unit:u52",
+        "theme:daily",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "chronological",
+      "tags": [
+        "kew-unit:u53",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "exile",
+      "tags": [
+        "kew-unit:u53",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "commemorate",
+      "tags": [
+        "kew-unit:u53",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conquest",
+      "tags": [
+        "kew-unit:u53",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "massacre",
+      "tags": [
+        "kew-unit:u53",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "advent",
+      "tags": [
+        "kew-unit:u53",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cavalier",
+      "tags": [
+        "kew-unit:u53",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "holocaust",
+      "tags": [
+        "kew-unit:u53",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "uprising",
+      "tags": [
+        "kew-unit:u53",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "gaol",
+      "tags": [
+        "kew-unit:u53",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "assassination",
+      "tags": [
+        "kew-unit:u53",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "colonial",
+      "tags": [
+        "kew-unit:u53",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "conqueror",
+      "tags": [
+        "kew-unit:u53",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "epoch",
+      "tags": [
+        "kew-unit:u54",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "imperial",
+      "tags": [
+        "kew-unit:u54",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "missionary",
+      "tags": [
+        "kew-unit:u54",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "aristocracy",
+      "tags": [
+        "kew-unit:u54",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "biographer",
+      "tags": [
+        "kew-unit:u54",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "chronology",
+      "tags": [
+        "kew-unit:u54",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "colonialism",
+      "tags": [
+        "kew-unit:u54",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "feudal",
+      "tags": [
+        "kew-unit:u54",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "feudalism",
+      "tags": [
+        "kew-unit:u54",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "forerunner",
+      "tags": [
+        "kew-unit:u54",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "genocide",
+      "tags": [
+        "kew-unit:u54",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "imperialism",
+      "tags": [
+        "kew-unit:u54",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "imperialist",
+      "tags": [
+        "kew-unit:u54",
+        "theme:history",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "renaissance",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "intone",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "eloquent",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "exquisite",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "acclaim",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "chisel",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "grotesque",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "juxtapose",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "rave",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "japan",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "aesthetic",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "esthetic",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "repertoire",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "accompaniment",
+      "tags": [
+        "kew-unit:u55",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "angular",
+      "tags": [
+        "kew-unit:u56",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "antagonist",
+      "tags": [
+        "kew-unit:u56",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cubism",
+      "tags": [
+        "kew-unit:u56",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "diction",
+      "tags": [
+        "kew-unit:u56",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dramatize",
+      "tags": [
+        "kew-unit:u56",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "essayist",
+      "tags": [
+        "kew-unit:u56",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "forgery",
+      "tags": [
+        "kew-unit:u56",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "monologue",
+      "tags": [
+        "kew-unit:u56",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prelude",
+      "tags": [
+        "kew-unit:u56",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "recital",
+      "tags": [
+        "kew-unit:u56",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sonnet",
+      "tags": [
+        "kew-unit:u56",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "stirring",
+      "tags": [
+        "kew-unit:u56",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "theatrical",
+      "tags": [
+        "kew-unit:u56",
+        "theme:arts",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "receivership",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "concession",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "cripple",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "accrue",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "expenditure",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "fluctuate",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "incur",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "monopoly",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "shrewd",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tariff",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "annuity",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "exorbitant",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "indemnity",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "plummet",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "procure",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "rebate",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "volatile",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "allocate",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prosperity",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "skyrocket",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "competitiveness",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "industrialize",
+      "tags": [
+        "kew-unit:u57",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "prohibitively",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "subsidize",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deficit",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "monopolize",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "subsidy",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "accrued",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "bottom-line",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "capitalism",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "consignment",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "counter-offer",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "depreciate",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "depreciation",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "devaluation",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "dumping",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "exclusivity",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "financier",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "franchise",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "futures",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "globalize",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "holding",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "importation",
+      "tags": [
+        "kew-unit:u58",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "indebtedness",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inducement",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "logistics",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "macroeconomics",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "magnate",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "middleman",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "outlay",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "overextend",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "overpayment",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "payable",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "protectionism",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "redistribute",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "reexport",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "slowdown",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "solvency",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "solvent",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "stagnation",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sterling",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tare",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "tonnage",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "transact",
+      "tags": [
+        "kew-unit:u59",
+        "theme:economy",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "compatible",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "deviate",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "traverse",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "compute",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "aviate",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "hydraulic",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "inaccessible",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "penetration",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "propeller",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "propulsion",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "supersonic",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "computation",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "computerization",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "defective",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "lubrication",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "martial",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "nautical",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "ply",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "sportsmanship",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "supersede",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "telecommunication",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    },
+    {
+      "word": "transship",
+      "tags": [
+        "kew-unit:u60",
+        "src:list=zhiyu-words"
+      ]
+    }
+  ]
+}

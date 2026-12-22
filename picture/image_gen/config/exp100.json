@@ -1,0 +1,35 @@
+{
+  "deepseek": {
+    "base": "https://api.deepseek.com",
+    "path": "/chat/completions",
+    "model": "deepseek-chat",
+    "timeout": 90,
+    "max_tokens": 700,
+    "temperature": 0.7,
+    "feedback_temperature": 0.5
+  },
+  "image": {
+    "size": 512,
+    "zimage_timeout": 600,
+    "krea2_timeout": 900
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8766
+  },
+  "styles": {
+    "mixed": {
+      "label": "混合媒介 (Krea2)",
+      "engine": "krea2",
+      "brief": "Editorial mixed-media collage: a photorealistic hand holding or interacting with one real object, combined with loose hand-drawn black marker doodles and a few small color accents. Atmospheric, expressive, slightly whimsical. Let the amount, size, and placement of doodles vary naturally; do not force a fixed count, palette, or white-space ratio.",
+      "tail": "realistic photograph on a clean light background, loose black marker doodles, small color accents, expressive editorial mood"
+    },
+    "flat": {
+      "label": "扁平矢量 (Z-Image)",
+      "engine": "zimage",
+      "brief": "Flat 2D vector children's picture-book illustration with a warm, gentle mood. Soft muted pastel colors, simple rounded shapes, a clean light background, and one clear scene. Let the palette and level of detail vary naturally; do not force a fixed color, object count, or size.",
+      "tail": "flat 2D vector illustration, children's picture-book style, soft pastel colors, clean light background, simple rounded shapes, gentle mood"
+    }
+  },
+  "safety_tail": "no written words, no letters, no numbers, no labels, no signs, no logos, no watermark; gentle, child-safe, all ages; the image must clearly express the target word's meaning and mood"
+}

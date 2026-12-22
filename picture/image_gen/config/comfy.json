@@ -1,0 +1,19 @@
+{
+  "server": "http://127.0.0.1:8188",
+  "comfyui_root": "D:/AI/ComfyUI/ComfyUI_windows_portable_50X",
+  "python": "D:/AI/ComfyUI/ComfyUI_windows_portable_50X/python_embeded/python.exe",
+  "main": "D:/AI/ComfyUI/ComfyUI_windows_portable_50X/ComfyUI/main.py",
+  "listen": "127.0.0.1",
+  "port": 8188,
+  "default_engine": "zimage",
+  "engines": {
+    "zimage": {
+      "workflow": "workflow.zimage.api.json",
+      "map": "workflow_map.zimage.json"
+    },
+    "krea2": {
+      "workflow": "workflow.krea2.api.json",
+      "map": "workflow_map.krea2.json"
+    }
+  }
+}

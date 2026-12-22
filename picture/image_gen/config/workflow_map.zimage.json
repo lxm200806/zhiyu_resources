@@ -1,0 +1,9 @@
+{
+  "_comment": "Z-Image Turbo。负面用 ConditioningZeroOut，不注入 negative 文本。",
+  "prompt": {"node": "27", "field": "text"},
+  "negative": null,
+  "seed": {"node": "3", "field": "seed"},
+  "filename_prefix": {"node": "9", "field": "filename_prefix"},
+  "width": {"node": "13", "field": "width"},
+  "height": {"node": "13", "field": "height"}
+}

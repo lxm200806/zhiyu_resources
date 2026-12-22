@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zhiyu 全局词库 · 人工校对</title>
+<style>
+:root { --bg:#f3f1eb; --card:#fff; --ink:#1c1b18; --muted:#6b675f; --line:#e4e0d6; --accent:#2f6fed; --ok:#1f7a4d; --warn:#9a4b12; --bad:#b23b3b; }
+* { box-sizing:border-box; }
+html, body { height:100%; }
+body { margin:0; display:flex; flex-direction:column; overflow:hidden; font:15px/1.45 "Segoe UI","PingFang SC",sans-serif; color:var(--ink); background:var(--bg); }
+header { flex:0 0 auto; background:var(--card); border-bottom:1px solid var(--line); padding:10px 16px; display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+.brand { font-weight:800; letter-spacing:.2px; }
+.runline { color:var(--muted); font-size:13px; }
+.unitbar { display:flex; gap:6px; align-items:center; }
+.unitbar select { max-width:520px; }
+.unitbar button { height:32px; padding:0 9px; }
+.counts { display:flex; gap:6px; flex-wrap:wrap; }
+.chip { background:#f1efe8; border:1px solid var(--line); border-radius:999px; padding:2px 9px; font-size:12px; color:var(--muted); }
+.chip b { color:var(--ink); }
+.toolbar { margin-left:auto; display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+input[type=search], select { height:32px; border:1px solid var(--line); border-radius:8px; padding:0 9px; background:#fff; color:var(--ink); font:inherit; font-size:13px; }
+button { height:34px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); padding:0 13px; font:inherit; font-size:13px; font-weight:600; cursor:pointer; }
+button:hover { border-color:#c9c3b5; }
+button:disabled { opacity:.45; cursor:not-allowed; }
+button.ok { background:var(--ok); border-color:var(--ok); color:#fff; }
+button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+button.warn { color:var(--warn); border-color:#e0c6ae; }
+main { flex:1 1 auto; min-height:0; display:grid; grid-template-columns:320px 1fr; }
+.list-pane { min-height:0; border-right:1px solid var(--line); background:#faf8f3; overflow:auto; padding:10px; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.thumb { border:1px solid var(--line); border-radius:10px; background:#fff; padding:6px; text-align:left; height:auto; display:flex; flex-direction:column; gap:5px; }
+.thumb img { width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:7px; background:#eee; display:block; }
+.thumb .w { font-size:13px; font-weight:700; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.thumb.selected { outline:2px solid var(--accent); outline-offset:1px; }
+.badge { display:inline-block; font-size:10px; border-radius:999px; padding:1px 6px; background:#eee; color:var(--muted); }
+.badge.review { background:#fff3d6; color:#7a5a12; }
+.badge.accepted { background:#dff3e7; color:var(--ok); }
+.badge.error { background:#fbe1e1; color:var(--bad); }
+.badge.queued, .badge.generating { background:#e6ecfb; color:var(--accent); }
+.work { min-height:0; overflow:auto; padding:16px 20px; }
+.empty { color:var(--muted); padding:40px; text-align:center; }
+.word-head h1 { margin:0; font-size:30px; letter-spacing:.3px; }
+.word-head .sub { color:var(--muted); margin-top:2px; }
+.word-head .sentence { margin-top:8px; color:#3f3a33; font-style:italic; }
+.pics { display:grid; grid-template-columns:minmax(0,560px) minmax(260px,1fr); gap:18px; margin-top:16px; align-items:start; }
+.main-img { width:100%; max-width:560px; aspect-ratio:1/1; object-fit:contain; background:#fff; border:1px solid var(--line); border-radius:12px; display:block; }
+.meta { color:var(--muted); font-size:12px; margin-top:6px; word-break:break-word; }
+.label { font-weight:700; font-size:13px; margin-bottom:7px; }
+.attempts { display:grid; grid-template-columns:repeat(auto-fill,minmax(74px,1fr)); gap:7px; margin-bottom:12px; }
+.attempt { border:1px solid var(--line); border-radius:8px; background:#fff; padding:4px; cursor:pointer; }
+.attempt img { width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:5px; display:block; background:#eee; }
+.attempt.selected { outline:2px solid var(--accent); }
+.attempt .am { font-size:10px; color:var(--muted); text-align:center; margin-top:2px; }
+details { margin-top:10px; }
+summary { cursor:pointer; color:var(--accent); font-size:13px; }
+pre { white-space:pre-wrap; word-break:break-word; font:12px/1.5 Consolas,monospace; background:#faf9f5; border:1px solid var(--line); border-radius:8px; padding:10px; max-height:220px; overflow:auto; }
+.rationale { margin-top:10px; color:var(--muted); font-size:13px; }
+.field { display:block; margin-top:14px; font-size:13px; font-weight:700; }
+.field textarea { width:100%; margin-top:6px; border:1px solid var(--line); border-radius:10px; padding:10px; font:13px/1.5 "Segoe UI","PingFang SC",sans-serif; color:var(--ink); background:#fff; resize:vertical; }
+#promptEn { min-height:110px; }
+#feedback { min-height:60px; }
+.actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:14px; }
+.status { margin-top:10px; min-height:20px; color:var(--muted); font-size:13px; white-space:pre-wrap; }
+.status.bad { color:var(--bad); }
+.toast { position:fixed; left:50%; bottom:22px; transform:translateX(-50%); background:#1f1d19; color:#fff; padding:9px 16px; border-radius:9px; font-size:13px; z-index:50; max-width:80vw; }
+.toast.bad { background:var(--bad); }
+.note { color:var(--muted); font-size:12px; }
+@media (max-width:900px) { main { grid-template-columns:1fr; } .list-pane { max-height:38vh; } .pics { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">exp100 · 人工校对</div>
+  <div class="runline" id="runLine">加载中…</div>
+  <div class="unitbar" id="unitBar" hidden>
+    <button id="prevUnit" title="上一单元">◀</button>
+    <select id="unitSelect" title="选择单元"></select>
+    <button id="nextUnit" title="下一单元">▶</button>
+  </div>
+  <div class="counts" id="counts"></div>
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="搜索单词">
+    <select id="filter">
+      <option value="all">全部</option>
+      <option value="review">待校对</option>
+      <option value="accepted">已采用</option>
+      <option value="ready">待出图</option>
+      <option value="error">出错</option>
+    </select>
+    <button id="refresh">刷新</button>
+  </div>
+</header>
+
+<main id="reviewView">
+  <aside class="list-pane"><div class="grid" id="list"></div></aside>
+  <section class="work">
+    <div class="empty" id="detailEmpty">选择左侧单词开始校对</div>
+    <div id="detailBody" hidden>
+      <div class="word-head">
+        <h1 id="wordTitle"></h1>
+        <div class="sub" id="wordSub"></div>
+        <div class="sentence" id="wordSentence"></div>
+      </div>
+      <div class="pics">
+        <div>
+          <img id="mainImg" class="main-img" alt="">
+          <div class="meta" id="imgMeta"></div>
+        </div>
+        <div>
+          <div class="label">attempt 历史</div>
+          <div class="attempts" id="attempts"></div>
+          <details><summary>最终 prompt（含风格/安全尾）</summary><pre id="finalPrompt"></pre></details>
+          <div class="rationale" id="rationale"></div>
+        </div>
+      </div>
+      <label class="field">提示词（可编辑）<textarea id="promptEn"></textarea></label>
+      <label class="field">哪里不好（写在这里，点“写问题并重新生成”会自动改提示词并出图）<textarea id="feedback" placeholder="例如：画面太抽象，看不出是 healthy；或者构图太像另一个词"></textarea></label>
+      <div class="actions">
+        <button id="accept" class="ok">采用 (A)</button>
+        <button id="seed">重新生图 (S)</button>
+        <button id="rewrite" class="primary">写问题并重新生成</button>
+        <button id="manual">保存提示词并生成 (G)</button>
+        <button id="save">只保存提示词</button>
+      </div>
+      <div class="status" id="status"></div>
+    </div>
+  </section>
+</main>
+
+<div id="toast" class="toast" hidden></div>
+
+<script>
+const S = { run:null, runId:null, library:true, unit:null, units:[], items:[], selectedId:null, item:null, attemptId:null, busy:false, filter:'all', q:'' };
+const $ = (s) => document.querySelector(s);
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+const STATUS = { pending:'待生成', ready:'待出图', queued:'排队中', generating:'生成中', review:'待校对', accepted:'已采用', error:'出错', missing:'缺提示词' };
+function esc(v){ return String(v==null?'':v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function badge(status){ const s=String(status||''); return `<span class="badge ${esc(s)}">${esc(STATUS[s]||s)}</span>`; }
+function toast(msg, bad){ const t=$('#toast'); t.textContent=msg; t.className='toast'+(bad?' bad':''); t.hidden=false; clearTimeout(t._h); t._h=setTimeout(()=>t.hidden=true, 3500); }
+async function api(path, opts){ const res=await fetch(path, opts); let data={}; try{ data=await res.json(); }catch(e){} if(!res.ok) throw new Error(data.error||('HTTP '+res.status)); return data; }
+function post(path, body){ return api(path, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)}); }
+function runUrl(path){
+  if(!S.runId) return path;
+  return path + (path.includes('?') ? '&' : '?') + 'run=' + encodeURIComponent(S.runId);
+}
+function unitOptionText(u){
+  if(!u.total) return `${u.unit_id} · ${u.theme||'—'} · ${u.word_count} 词 · 待初始化`;
+  return `${u.unit_id} · ${u.theme||'—'} · ${u.images_ready}/${u.total} 图 · 采用 ${u.accepted||0}${u.image_status==='ready'?' ✓':''}`;
+}
+function renderUnitChips(u){
+  const c = u.counts || u;
+  const chips = [
+    ['总', c.total||u.word_count||0],
+    ['提示词', c.prompts_ready||0],
+    ['有图', c.images_ready||0],
+    ['已采用', c.accepted||0],
+    ['出错', (c.errors||0)+(c.prompts_error||0)],
+  ];
+  $('#counts').innerHTML = chips.map(([k,v])=>`<span class="chip">${k} <b>${v}</b></span>`).join('');
+}
+function renderSelectedUnit(){
+  if(!S.library) return;
+  const u = S.units.find(x=>x.run_id===S.runId);
+  if(u){
+    $('#runLine').textContent = `${u.level} · ${u.unit_id} · ${u.theme||''} · style=${u.style||(S.run&&S.run.style)||''}`;
+    renderUnitChips(u);
+    const sel=$('#unitSelect');
+    if(sel.value!==S.runId) sel.value=S.runId;
+  }
+}
+
+async function refreshState(){
+  const st=await api(runUrl('/api/state'));
+  S.run=st.run; S.runId=st.run.run_id; S.unit=st.unit||null;
+  $('#unitBar').hidden=false;
+  if(S.unit) renderUnitChips(S.unit);
+  $('#runLine').textContent = S.unit
+    ? `${S.unit.level} · ${S.unit.unit_id} · ${S.unit.theme||''} · style=${S.run.style}`
+    : `${S.run.run_id} · style=${S.run.style}`;
+  return st;
+}
+
+async function loadUnits(){
+  const d=await api('/api/library/units');
+  S.units=d.units||[];
+  S.library=!!d.library;
+  if(!S.runId) S.runId=d.default_run_id || (S.units[0]&&S.units[0].run_id) || null;
+  const sel=$('#unitSelect');
+  sel.innerHTML='';
+  const groups=new Map();
+  for(const u of S.units){
+    const key=u.level||'';
+    let g=groups.get(key);
+    if(!g){ g=document.createElement('optgroup'); g.label=key; groups.set(key,g); }
+    const o=document.createElement('option');
+    o.value=u.run_id;
+    o.textContent=unitOptionText(u);
+    o.disabled=!u.total;
+    g.appendChild(o);
+  }
+  for(const g of groups.values()) sel.appendChild(g);
+  if(S.runId) sel.value=S.runId;
+  $('#unitBar').hidden=!S.library;
+  renderSelectedUnit();
+}
+
+async function loadItems(){
+  const qs=new URLSearchParams({status:S.filter, q:S.q});
+  const d=await api(runUrl('/api/items?'+qs));
+  S.items=d.items||[];
+  renderList();
+  if(!S.selectedId && S.items.length) await selectItem(S.items[0].id);
+  else if(S.selectedId && !S.items.some(i=>i.id===S.selectedId)){ S.selectedId=null; if(S.items.length) await selectItem(S.items[0].id); else clearDetail(); }
+}
+
+function renderList(){
+  const box=$('#list'); box.innerHTML='';
+  for(const it of S.items){
+    const btn=document.createElement('button');
+    btn.className='thumb'+(it.id===S.selectedId?' selected':'');
+    btn.type='button';
+    const img=it.latest && it.latest.image_url ? `<img src="${esc(it.latest.image_url)}" alt="">` : `<div style="width:100%;aspect-ratio:1/1;border-radius:7px;background:#eee"></div>`;
+    btn.innerHTML = `${img}<div class="w">${esc(it.word)}</div><div>${badge(it.status)} ${it.style==='mixed'?'M':'F'}</div>`;
+    btn.addEventListener('click', ()=>selectItem(it.id));
+    box.appendChild(btn);
+  }
+  if(!S.items.length) box.innerHTML='<div class="empty">没有匹配的单词</div>';
+}
+
+function clearDetail(){ $('#detailBody').hidden=true; $('#detailEmpty').hidden=false; $('#detailEmpty').textContent='选择左侧单词开始校对'; }
+
+async function selectItem(id){
+  S.selectedId=id; S.attemptId=null; renderList();
+  const d=await api(runUrl('/api/item?id='+id));
+  S.item=d.item;
+  const attempts=S.item.attempts||[];
+  const withImg=attempts.find(a=>a.image_url);
+  S.attemptId = withImg ? withImg.id : (S.item.latest?S.item.latest.id:null);
+  $('#feedback').value=''; $('#status').textContent=''; $('#status').className='status';
+  renderDetail();
+}
+
+function currentAttempt(){ const arr=(S.item&&S.item.attempts)||[]; return arr.find(a=>a.id===S.attemptId) || (S.item&&S.item.latest) || null; }
+
+function renderDetail(){
+  const it=S.item; if(!it){ clearDetail(); return; }
+  $('#detailEmpty').hidden=true; $('#detailBody').hidden=false;
+  $('#wordTitle').textContent=it.word;
+  $('#wordSub').textContent=`${it.pos||''} · ${it.meaning_zh||''} ${it.meaning_en?'/ '+it.meaning_en:''} · ${it.engine||''}`;
+  $('#wordSentence').textContent=it.sentence||'';
+  const att=currentAttempt();
+  const img=$('#mainImg');
+  if(att && att.image_url){ img.src=att.image_url; img.style.display='block'; }
+  else { img.removeAttribute('src'); img.style.display='none'; }
+  $('#imgMeta').textContent = att ? `attempt ${att.attempt_no} · ${att.status} · seed ${att.seed} · ${att.elapsed?att.elapsed+'s':''}${att.error?' · '+att.error:''}` : '还没有图片';
+  const strip=$('#attempts'); strip.innerHTML='';
+  for(const a of (it.attempts||[])){
+    const b=document.createElement('div');
+    b.className='attempt'+(a.id===S.attemptId?' selected':'');
+    b.innerHTML = (a.image_url?`<img src="${esc(a.image_url)}" alt="">`:`<div style="aspect-ratio:1/1;background:#eee;border-radius:5px"></div>`)+`<div class="am">a${esc(a.attempt_no)} · ${esc(a.status)}</div>`;
+    b.addEventListener('click', ()=>{ S.attemptId=a.id; renderDetail(); });
+    strip.appendChild(b);
+  }
+  $('#promptEn').value=it.prompt_en||'';
+  $('#finalPrompt').textContent=it.final_prompt||'';
+  $('#rationale').textContent=it.rationale_zh||'';
+  $('#accept').disabled = S.busy || !(att && att.image_url);
+  $('#rewrite').disabled = S.busy || !it.prompt_en;
+  $('#seed').disabled = S.busy || !it.prompt_en;
+  $('#manual').disabled = S.busy || !it.prompt_en;
+  $('#save').disabled = S.busy || !it.prompt_en;
+}
+
+function setBusy(b, text){
+  S.busy=b;
+  for(const id of ['#accept','#rewrite','#seed','#manual','#save']) $(id).disabled=b;
+  for(const id of ['#unitSelect','#prevUnit','#nextUnit']) $(id).disabled=b;
+  const st=$('#status'); st.className='status'+(b?'':''); st.textContent=text||'';
+}
+
+async function reloadItem(attemptId){
+  const d=await api(runUrl('/api/item?id='+S.selectedId));
+  S.item=d.item;
+  if(attemptId && (S.item.attempts||[]).some(a=>a.id===attemptId)) S.attemptId=attemptId;
+  renderDetail();
+  await refreshState();
+  await loadItems();
+}
+
+async function acceptCurrent(){
+  if(S.busy) return;
+  const att=currentAttempt();
+  if(!att || !att.image_url){ toast('当前 attempt 没有图片', true); return; }
+  const list=S.items.slice();
+  const idx=list.findIndex(i=>i.id===S.selectedId);
+  const next=(list[idx+1]||list[idx-1]||{}).id;
+  setBusy(true, '采用中…');
+  try{
+    await post('/api/accept',{run_id:S.runId, item_id:S.selectedId, attempt_id:att.id});
+    toast('已采用');
+    S.selectedId=next||null;
+    await refreshState();
+    if(S.selectedId) await selectItem(S.selectedId); else { await loadItems(); }
+  }catch(e){ toast(e.message, true); }
+  finally{ setBusy(false, ''); renderDetail(); }
+}
+
+async function waitAttempt(id){
+  for(;;){
+    await sleep(1500);
+    let d;
+    try{ d=await api(runUrl('/api/attempt?attempt_id='+id)); }catch(e){ toast(e.message, true); return false; }
+    const a=d.attempt;
+    if(a.status==='generated'){ await reloadItem(id); toast('新图已生成'); return true; }
+    if(a.status==='error'){ await reloadItem(); toast(a.error||'生成失败', true); return false; }
+    $('#status').textContent=`生成中… ${a.started_at?'':'（排队）'}`;
+  }
+}
+
+async function regenerate(mode){
+  if(S.busy) return;
+  const body={run_id:S.runId, item_id:S.selectedId, mode};
+  if(mode==='feedback'){
+    body.feedback=$('#feedback').value.trim();
+    if(!body.feedback){ toast('先填写不合适原因', true); $('#feedback').focus(); return; }
+  }
+  if(mode==='manual'){
+    body.prompt_en=$('#promptEn').value.trim();
+    if(!body.prompt_en){ toast('提示词不能为空', true); return; }
+  }
+  setBusy(true, mode==='feedback'?'重写提示词…':'排队生成…');
+  try{
+    const d=await post('/api/regenerate', body);
+    if(mode==='feedback') toast('提示词已重写，开始生成');
+    await waitAttempt(d.attempt_id);
+  }catch(e){ toast(e.message, true); }
+  finally{ setBusy(false, ''); renderDetail(); }
+}
+
+async function savePrompt(){
+  if(S.busy) return;
+  const prompt=$('#promptEn').value.trim();
+  if(!prompt){ toast('提示词不能为空', true); return; }
+  setBusy(true, '保存中…');
+  try{
+    await post('/api/prompt',{run_id:S.runId, item_id:S.selectedId, prompt_en:prompt, negative_en:S.item.negative_en||'', rationale_zh:S.item.rationale_zh||''});
+    toast('提示词已保存');
+    await reloadItem();
+  }catch(e){ toast(e.message, true); }
+  finally{ setBusy(false, ''); renderDetail(); }
+}
+
+function move(dir){
+  const idx=S.items.findIndex(i=>i.id===S.selectedId);
+  const next=S.items[idx+dir];
+  if(next) selectItem(next.id);
+}
+
+async function switchUnit(runId){
+  if(!runId || runId===S.runId) return;
+  S.runId=runId; S.selectedId=null; S.item=null; S.attemptId=null;
+  clearDetail();
+  try{
+    await refreshState();
+    renderSelectedUnit();
+    await loadItems();
+  }catch(e){ toast(e.message, true); }
+}
+
+function moveUnit(dir){
+  const idx=S.units.findIndex(u=>u.run_id===S.runId);
+  const next=S.units[idx+dir];
+  if(next) switchUnit(next.run_id);
+}
+
+$('#refresh').addEventListener('click', async ()=>{ try{ await refreshState(); await loadUnits(); await loadItems(); }catch(e){ toast(e.message,true); } });
+$('#search').addEventListener('input', (e)=>{ S.q=e.target.value.trim(); clearTimeout(S._t); S._t=setTimeout(()=>loadItems().catch(err=>toast(err.message,true)),250); });
+$('#filter').addEventListener('change', (e)=>{ S.filter=e.target.value; loadItems().catch(err=>toast(err.message,true)); });
+$('#accept').addEventListener('click', acceptCurrent);
+$('#rewrite').addEventListener('click', ()=>regenerate('feedback'));
+$('#seed').addEventListener('click', ()=>regenerate('new_seed'));
+$('#manual').addEventListener('click', ()=>regenerate('manual'));
+$('#save').addEventListener('click', savePrompt);
+$('#unitSelect').addEventListener('change', (e)=>switchUnit(e.target.value));
+$('#prevUnit').addEventListener('click', ()=>moveUnit(-1));
+$('#nextUnit').addEventListener('click', ()=>moveUnit(1));
+
+setInterval(async ()=>{
+  if(S.busy) return;
+  try{
+    const d=await api('/api/library/units');
+    S.units=d.units||[];
+    const sel=$('#unitSelect');
+    const byVal={};
+    for(const o of sel.options) byVal[o.value]=o;
+    for(const u of S.units){ const o=byVal[u.run_id]; if(o){ o.textContent=unitOptionText(u); o.disabled=!u.total; } }
+    renderSelectedUnit();
+  }catch(e){ /* 轮询失败不弹提示 */ }
+}, 5000);
+
+document.addEventListener('keydown', (e)=>{
+  const tag=(e.target.tagName||'').toLowerCase();
+  if(['input','textarea','select'].includes(tag)) return;
+  if(e.key==='a'||e.key==='A'){ e.preventDefault(); acceptCurrent(); }
+  else if(e.key==='s'||e.key==='S'){ e.preventDefault(); regenerate('new_seed'); }
+  else if(e.key==='g'||e.key==='G'){ e.preventDefault(); regenerate('manual'); }
+  else if(e.key==='j'||e.key==='J'||e.key==='ArrowDown'){ e.preventDefault(); move(1); }
+  else if(e.key==='k'||e.key==='K'||e.key==='ArrowUp'){ e.preventDefault(); move(-1); }
+});
+
+(async function boot(){
+  try{
+    await refreshState();
+    await loadUnits();
+    await refreshState();
+    $('#reviewView').hidden=false;
+    await loadItems();
+  }catch(e){ toast(e.message, true); }
+})();
+</script>
+</body>
+</html>

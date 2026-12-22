@@ -1,0 +1,23 @@
+# 运行产物 / 导出图片（不入库）
+image_gen/out/
+assets/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tmp
+*.log
+
+# 密钥
+deepseek_key.txt
+*_key.txt
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 增量清单 / 旧图归档缓存
+.state/
